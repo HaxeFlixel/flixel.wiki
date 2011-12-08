@@ -1,7 +1,5 @@
 ### FlxSprite:
-- colorTransform
 - rotation
-- alpha
 - scale (for cpp target only uniform scaling will be supported)
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp)
 

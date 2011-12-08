@@ -1,6 +1,12 @@
 ### FlxSprite:
-- rotation
+- rotation (for non-baked sprites) 
 - scale (for cpp target only uniform scaling will be supported)
+- stamp() method
+- drawLine() method
+- fill() method
+- replaceColor() method
+- setPixels() method
+- pixelsOverlapPoint() method (maybe, but it will be very slow)
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp)
 
 ### FlxText: need further investigation (but I think I'll need to avoid to use FlxText and replace it with standart TextField or FlxBitmapFont from FlixelPowerTools)

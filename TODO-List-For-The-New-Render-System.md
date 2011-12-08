@@ -1,6 +1,7 @@
 ### FlxSprite:
 - rotation (for non-baked sprites) 
 - scale (for cpp target only uniform scaling will be supported)
+- antialiasing (will affect all sprites with the same bitmapData instance)
 - stamp() method
 - drawLine() method
 - fill() method

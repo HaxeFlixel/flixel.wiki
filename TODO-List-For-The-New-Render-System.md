@@ -1,5 +1,4 @@
 ### FlxSprite:
-- loadRotatedGraphic()
 - colorTransform
 - rotation
 - alpha

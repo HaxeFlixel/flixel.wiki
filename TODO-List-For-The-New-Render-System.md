@@ -10,6 +10,7 @@
 
 ### FlxCamera:
 - drawFX() method
+- make x, y, width, height getters/setters for better multiple cameras support
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp)
 
 ### FlxG (or FlxGame???): 

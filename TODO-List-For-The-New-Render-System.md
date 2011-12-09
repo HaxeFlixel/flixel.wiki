@@ -2,7 +2,6 @@
 - antialiasing (will affect all sprites with the same bitmapData instance)
 - stamp() method
 - drawLine() method
-- replaceColor() method
 - setPixels() method
 - pixelsOverlapPoint() method (maybe, but it will be very slow)
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp)

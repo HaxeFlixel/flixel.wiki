@@ -9,7 +9,6 @@
 ### FlxTileMap: need further investigation (need big rework of drawing methods)
 
 ### FlxCamera:
-- drawFX() method - problem with fading in flash
 - make x, y, width, height getters/setters for better multiple cameras support
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp)
 

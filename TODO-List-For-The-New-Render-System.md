@@ -21,3 +21,4 @@
 
 ### TileSheetManager:
 - maybe add swapTileSheets(), setRenderIndex(), getRenderIndex(), methods for changing tileSheet's draw order
+- add antialiasing property to TileSheetManager and TileSheetData

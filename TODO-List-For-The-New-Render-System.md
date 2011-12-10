@@ -22,3 +22,5 @@
 
 ### See "// TODO" tags in source
 ### See "#if flash" tags in source (for example useHandCursor, colorTransform etc.)
+
+### Check FlxSave class (SharedObject.flush();)

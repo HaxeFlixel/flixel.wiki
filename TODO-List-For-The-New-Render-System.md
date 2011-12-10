@@ -1,6 +1,3 @@
-### FlxSprite:
-- pixelsOverlapPoint() method (maybe, but it will be very slow)
-
 ### FlxText: need further investigation (but I think I'll need to avoid to use FlxText and replace it with standart TextField or FlxBitmapFont from FlixelPowerTools)
 
 ### FlxTileMap: need further investigation (need big rework of drawing methods)

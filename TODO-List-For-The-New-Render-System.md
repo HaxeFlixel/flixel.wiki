@@ -1,7 +1,5 @@
 ### FlxSprite:
-- stamp() method
 - pixelsOverlapPoint() method (maybe, but it will be very slow)
-- make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp)
 
 ### FlxText: need further investigation (but I think I'll need to avoid to use FlxText and replace it with standart TextField or FlxBitmapFont from FlixelPowerTools)
 

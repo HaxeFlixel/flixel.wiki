@@ -9,9 +9,6 @@
 ### FlxCamera:
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.
 
-### FlxG (or FlxGame???): 
-- add clear() method for deleting TileSheetData when switching to another FlxState
-
 ### TileSheetManager:
 - maybe add swapTileSheets(), setRenderIndex(), getRenderIndex(), methods for changing tileSheet's draw order
 - add antialiasing property to TileSheetManager and TileSheetData
@@ -22,6 +19,8 @@
 - drawDebug() method
 
 ### FlxTilemapBuffer
+
+### Need to view all the code after new system will be "finished"
 
 ### See "// TODO" tags in source
 ### See "#if flash" tags in source (for example useHandCursor, colorTransform etc.)

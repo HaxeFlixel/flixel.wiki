@@ -10,7 +10,6 @@
 
 ### TileSheetManager:
 - maybe add swapTileSheets(), setRenderIndex(), getRenderIndex(), methods for changing tileSheet's draw order
-- add antialiasing property to TileSheetManager and TileSheetData
 
 ### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 

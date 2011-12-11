@@ -1,4 +1,9 @@
-### FlxText: need further investigation (but I think I'll need to avoid to use FlxText and replace it with standart TextField or FlxBitmapFont from FlixelPowerTools)
+### FlxSprite:
+- When I loadGraphics/makeGraphics I need to check condition "_tileSheetData != null". If it's true then I need destroy "_tileSheetData" and create new.
+
+### FlxText: 
+- need further investigation (but I think I'll need to avoid to use FlxText and replace it with standart TextField or FlxBitmapFont from FlixelPowerTools)
+- in the calcFrame() method I need to destroy "_tileSheetData" if it exists (clear memory) and create it again.
 
 ### FlxObject:
 - drawDebug() method

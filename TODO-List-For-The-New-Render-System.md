@@ -19,3 +19,5 @@
 ### See "#if flash" tags in source (for example useHandCursor, colorTransform etc.)
 
 ### Check FlxSave class (SharedObject.flush();)
+
+### Maybe add drawing api to FlxSprite for faster line-drawing in cpp?

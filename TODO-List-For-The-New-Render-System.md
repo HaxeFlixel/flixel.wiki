@@ -6,7 +6,7 @@
 ### FlxTileMap: need further investigation (need big rework of drawing methods)
 
 ### FlxCamera:
-- make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also buffer, screen and _flashBitmap properties.
+- make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.
 
 ### FlxG (or FlxGame???): 
 - add clear() method for deleting TileSheetData when switching to another FlxState

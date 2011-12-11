@@ -2,5 +2,6 @@
 2. There is only uniform scaling for FlxSprites (see par.1). Only scale.x property affects the size of graphics.
 3. Setting antialiasing property of FlxSprite will affect all FlxSprites which share the same bitmapData (see par.1)
 4. On cpp target FlxText will be usable only for statical text fields (because it use bitmapData generation/manipulation which is slow on cpu)
+5. Added "x", "y", "width" and "height" getters/setters on cpp target for better camera manipulation. For example, if you want to change camera's size and position (for a game with multiple cameras or in other case). Need to think more about it...
 
 maybe I'll remember something else

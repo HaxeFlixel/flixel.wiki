@@ -1,5 +1,5 @@
 ### FlxSprite:
-- When I loadGraphics/makeGraphics I need to check condition "_tileSheetData != null". If it's true then I need destroy "_tileSheetData" and create new.
+- When I loadGraphics/makeGraphics I need to check condition "_tileSheetData != null". If it's true then I need to destroy "_tileSheetData" and create new.
 
 ### FlxText: 
 - need further investigation (but I think I'll need to avoid to use FlxText and replace it with standart TextField or FlxBitmapFont from FlixelPowerTools)

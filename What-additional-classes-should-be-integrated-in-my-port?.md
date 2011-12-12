@@ -12,5 +12,5 @@
 
 
 2. From other sources:
-- FlxEmitterExt (from https://github.com/krix/ParticleTest)
-- FlxTilemapExt (from https://github.com/TheTurnipMaster/SlopeDemo)
+ - FlxEmitterExt (from https://github.com/krix/ParticleTest)
+ - FlxTilemapExt (from https://github.com/TheTurnipMaster/SlopeDemo)

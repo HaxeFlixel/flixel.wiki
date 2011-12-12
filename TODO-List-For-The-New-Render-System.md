@@ -3,7 +3,7 @@
 ### FlxObject:
 - drawDebug() method
 
-### FlxTileMap: need further investigation (need big rework of drawing methods)
+### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods)
 
 ### FlxCamera:
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.

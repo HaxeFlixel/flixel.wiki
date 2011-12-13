@@ -4,6 +4,7 @@
 - drawDebug() method
 
 ### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
+- draw() method rework (main priority)
 - drawTilemap() method rework (main priority)
 - makeDebugTile() method rework
 - _debugRect - do I need it in cpp?

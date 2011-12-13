@@ -24,8 +24,6 @@
 ### FlxPath:
 - drawDebug() method
 
-### FlxTilemapBuffer
-
 ### Need to view all the code after new system will be "finished"
 
 ### See "// TODO" tags in source

@@ -17,7 +17,7 @@
 - maybe add swapTileSheets(), setRenderIndex(), getRenderIndex(), methods for changing tileSheet's draw order
 
 ### TileSheetData:
-- maybe add additional parameter to addSpriteFramesData() method to define "center"-points of tiles. if it's null then "center" of tile is at it's geometrical center (0.5 * width, 0.5 * height).
+- maybe add additional parameter to addSpriteFramesData() method to define "center"-points of tiles. if it's null then "center" of tile is at it's geometrical center (0.5 * width, 0.5 * height). It is actual for FlxTilemap drawing.
 
 ### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 

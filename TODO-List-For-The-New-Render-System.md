@@ -2,6 +2,7 @@
 
 ### FlxObject:
 - drawDebug() method
+- _debugRect - do I need it in cpp?
 
 ### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
 - makeDebugTile() method rework

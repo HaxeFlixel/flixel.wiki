@@ -2,10 +2,10 @@
 
 ### FlxObject:
 - drawDebug() method
-- _debugRect - do I need it in cpp?
 
 ### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
 - makeDebugTile() method rework
+- _debugRect - do I need it in cpp?
 
 ### FlxCamera:
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.

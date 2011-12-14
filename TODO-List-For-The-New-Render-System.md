@@ -8,6 +8,7 @@
 - makeDebugTile() method rework
 
 ### FlxCamera:
+- make "color" property working for drawTiles() operation. 
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.
 
 ### TileSheetData:

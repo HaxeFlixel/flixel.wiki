@@ -14,7 +14,7 @@
 - add "isTilemap:Bool" property for faster FlxTilemap drawing (without, rgb-transformation, scaling, rotation and alpha)
 
 ### TileSheetManager:
-- maybe add swapTileSheets(), setRenderIndex(), getRenderIndex(), methods for changing tileSheet's draw order
+- add swapTileSheets(), setRenderIndex(), getRenderIndex(), methods for changing tileSheet's draw order
 
 ### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 

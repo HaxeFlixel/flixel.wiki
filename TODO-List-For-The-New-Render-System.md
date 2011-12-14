@@ -4,14 +4,14 @@
 - drawDebug() method
 
 ### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
-- loadMap() method rework (main priority)
-- drawTilemap() method rework (main priority)
-- updateTile() method rework
+- drawTilemap() method rework - debug draw mode
 - makeDebugTile() method rework
-- _debugRect - do I need it in cpp?
 
 ### FlxCamera:
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.
+
+### TileSheetData:
+- add isTilemap:Bool property for faster FlxTilemap drawing (without, rgb-transformation, scaling, rotation and alpha)
 
 ### TileSheetManager:
 - maybe add swapTileSheets(), setRenderIndex(), getRenderIndex(), methods for changing tileSheet's draw order

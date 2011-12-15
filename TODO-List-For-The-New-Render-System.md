@@ -11,7 +11,8 @@
 - makeDebugTile() method rework
 
 ### FlxCamera:
-- fix multicamera support (some weird behavior)
+- fix multicamera support (some weird behavior) - make it support scaling
+- use fix from krix for smoother camera scrolling
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.
 
 ### TileSheetData:

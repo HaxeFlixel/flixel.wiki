@@ -1,5 +1,8 @@
 ### FlxText: You'll need to avoid to use FlxText for dynamic text (I think to replace it with standart TextField or FlxBitmapFont from FlixelPowerTools). It's usable only for static texts.
 
+### FlxInput + Keyboard:
+- letter keys doesn't work
+
 ### FlxObject:
 - drawDebug() method
 

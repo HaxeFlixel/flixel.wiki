@@ -12,10 +12,12 @@
 
 ### FlxObject:
 - drawDebug() method
+- add makeDebugTiles() method
 
 ### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
 - drawTilemap() method rework - debug draw mode
-- makeDebugTile() method rework
+- makeDebugTile() method rework (make it work only in flash)
+- add makeDebugTiles() method
 - cleanUp the code for new render system
 
 ### FlxCamera:

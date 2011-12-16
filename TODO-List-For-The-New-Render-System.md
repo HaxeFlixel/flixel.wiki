@@ -4,7 +4,7 @@
 - load default graphic in constructor causes crash error
 
 ### FlxInput + Keyboard:
-- letter keys doesn't work on cpp (this should be easy) - no, it's not that easy. it is nme issue
+- letter keys now working but numpad keys not. It is nme issue
 
 ### FlxObject:
 - drawDebug() method
@@ -15,7 +15,6 @@
 
 ### FlxCamera:
 - fix multicamera support (some weird behavior) - make it support scaling
-- use fix from krix for smoother camera scrolling
 - make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.
 
 ### TileSheetData:

@@ -3,6 +3,9 @@
 ### FlxSprite:
 - load default graphic in constructor causes crash error
 
+### Asset management:
+- rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)
+
 ### FlxInput + Keyboard:
 - letter keys now working but numpad keys not. It is nme issue
 

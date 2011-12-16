@@ -3,6 +3,7 @@
 3. Setting antialiasing property of FlxSprite will affect all FlxSprites which share the same bitmapData (see par.1)
 4. On cpp target FlxText will be usable only for statical text fields (because it use bitmapData generation/manipulation which is slow on cpu)
 5. Added "x", "y", "width" and "height" getters/setters on cpp target for better camera manipulation. For example, if you want to change camera's size and position (for a game with multiple cameras or in other case). Need to think more about it...
-6. Because I chose drawTiles() method there are several additional methods for FlxSprite (FlxText, FlxButton) and FlxTilemap for draw-order control (will be).
+6. There are differencies in scaled FlxCamera posiotioning between flash and cpp.
+7. Because I chose drawTiles() method there are several additional methods for FlxSprite (FlxText, FlxButton) and FlxTilemap for draw-order control (will be).
 
 maybe I'll remember something else

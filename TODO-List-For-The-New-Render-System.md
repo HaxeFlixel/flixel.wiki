@@ -1,5 +1,8 @@
 ### FlxText: You'll need to avoid to use FlxText for dynamic text (I think to replace it with standart TextField or FlxBitmapFont from FlixelPowerTools). It's usable only for static texts.
 
+### FlxSprite:
+- load default graphic in constructor causes crash error
+
 ### FlxInput + Keyboard:
 - letter keys doesn't work on cpp (this should be easy) - no, it's not that easy. it is nme issue
 

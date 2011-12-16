@@ -2,6 +2,7 @@
 
 ### FlxSprite:
 - load default graphic in constructor causes crash error
+- cleanUp the code for new render system
 
 ### Asset management:
 - rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)
@@ -15,6 +16,7 @@
 ### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
 - drawTilemap() method rework - debug draw mode
 - makeDebugTile() method rework
+- cleanUp the code for new render system
 
 ### FlxCamera:
 - fix multicamera support (some weird behavior) - make it support scaling

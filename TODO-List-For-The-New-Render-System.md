@@ -6,9 +6,6 @@
 ### Asset management:
 - rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)
 
-### FlxCamera:
-- camera positioning should work the same in flash and cpp
-
 ### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 
 ### FlxG and FlxGame:

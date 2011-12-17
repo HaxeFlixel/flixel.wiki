@@ -9,9 +9,6 @@
 ### FlxCamera:
 - camera positioning should work the same in flash and cpp
 
-### TileSheetManager:
-- add swapTileSheets(), setTileSheetIndex(), getTileSheetIndex() methods for changing tileSheet's draw order.
-
 ### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 
 ### FlxG and FlxGame:

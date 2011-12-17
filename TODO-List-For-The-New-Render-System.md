@@ -25,7 +25,7 @@
 
 ### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 
-### FlxPath:
+### FlxPath + DebugPathDisplay:
 - drawDebug() method
 
 ### Need to view all the code after new system will be "finished"

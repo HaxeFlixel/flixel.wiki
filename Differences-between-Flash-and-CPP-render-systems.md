@@ -7,6 +7,6 @@
 7. Setting FlxCamera's alpha will affect only it's backgound but not everything else that is drawn on that camera (FlxSprite, FlxText, FlxTilemap etc.). It's NME's issue.
 8. Because I chose drawTiles() method there are several additional methods for FlxSprite (FlxText, FlxButton) and FlxTilemap for draw-order control (will be).
 
-9. Not rendring system specific but keyboard's letter keys are working but numpad keys not. It is also NME's issue
+9. Not rendering system specific but keyboard's letter keys are working but numpad keys not. It is also NME's issue
 
 maybe I'll remember something else

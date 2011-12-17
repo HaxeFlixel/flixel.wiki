@@ -10,14 +10,7 @@
 ### FlxInput + Keyboard:
 - letter keys now working but numpad keys not. It is nme issue
 
-### FlxObject:
-- drawDebug() method
-- add makeDebugTiles() method
-
 ### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
-- drawTilemap() method rework - debug draw mode
-- makeDebugTile() method rework (make it work only in flash)
-- add makeDebugTiles() method
 - cleanUp the code for new render system
 
 ### FlxCamera:
@@ -29,8 +22,6 @@
 
 ### TileSheetManager:
 - add swapTileSheets(), setTileSheetIndex(), getTileSheetIndex() methods for changing tileSheet's draw order.
-- add "?isDebug:Bool=false" parameter to addTileSheet() method - for adding debug tileSheets (if it is true). They will be drawn after all FlxSprites and TileSheets.
-- alter renderAll() method for drawing debug tilesheets.
 
 ### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 

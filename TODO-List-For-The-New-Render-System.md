@@ -7,7 +7,7 @@
 - rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)
 
 ### FlxCamera:
-- fix multicamera support (some weird behavior) - make it support scaling
+- camera positioning should work the same in flash and cpp
 
 ### TileSheetManager:
 - add swapTileSheets(), setTileSheetIndex(), getTileSheetIndex() methods for changing tileSheet's draw order.

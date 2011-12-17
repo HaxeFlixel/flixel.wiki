@@ -13,7 +13,7 @@
 - fix multicamera support (some weird behavior) - make it support scaling
 
 ### TileSheetData:
-- add "isTilemap:Bool" property for faster FlxTilemap drawing (without, rgb-transformation, scaling, rotation and alpha) (maybe, could be hard)
+- add "isTilemap:Bool" property for faster FlxTilemap drawing (without scaling, rotation and alpha) (maybe, could be hard)
 
 ### TileSheetManager:
 - add swapTileSheets(), setTileSheetIndex(), getTileSheetIndex() methods for changing tileSheet's draw order.

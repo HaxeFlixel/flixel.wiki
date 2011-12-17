@@ -2,7 +2,6 @@
 
 ### FlxSprite:
 - load default graphic in constructor causes crash error
-- cleanUp the code for new render system
 
 ### Asset management:
 - rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)
@@ -10,12 +9,8 @@
 ### FlxInput + Keyboard:
 - letter keys now working but numpad keys not. It is nme issue
 
-### FlxTileMap + FlxTilemapBuffer: need further investigation (need big rework of drawing methods):
-- cleanUp the code for new render system
-
 ### FlxCamera:
 - fix multicamera support (some weird behavior) - make it support scaling
-- make optional calls for different operations depending on the compilation target (cleanUp unnecessary calls for cpp) - see also "buffer", "screen" and "_flashBitmap" camera's properties.
 
 ### TileSheetData:
 - add "isTilemap:Bool" property for faster FlxTilemap drawing (without, rgb-transformation, scaling, rotation and alpha) (maybe, could be hard)

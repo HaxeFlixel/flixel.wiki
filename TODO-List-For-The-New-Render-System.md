@@ -2,7 +2,7 @@
 
 ### FlxText: You'll need to avoid to use FlxText for dynamic text. It's usable only for static texts.
 
-### Add special class for text which will extend TextField and will be updated by Flixel core.
+### Add special class for text which will extend TextField and will be updated by Flixel core (it will not support rotation for text).
 
 ### FlxBitmapFont:
 - make it work with the new render system

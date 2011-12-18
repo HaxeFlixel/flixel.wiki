@@ -2,17 +2,18 @@
 2. There is only uniform scaling for FlxSprites (see par.1). Only scale.x property affects the size of graphics.
 3. Setting antialiasing property of FlxSprite will affect all FlxSprites which share the same bitmapData (see par.1)
 4. On cpp target FlxText will be usable only for statical text fields (because it use bitmapData generation/manipulation which is slow on cpu)
-5. Added "x", "y", "width" and "height" getters/setters on cpp target for better camera manipulation. For example, if you want to change camera's size and position (for a game with multiple cameras or in other case). Need to think more about it...
-6. Added "fog" property to FlxCamera (in cpp). Try it for yourself. Nothing special.
-6. There are differencies in scaled FlxCamera posiotioning between flash and cpp.
-7. Setting FlxCamera's alpha will affect only it's backgound but not everything else that is drawn on that camera (FlxSprite, FlxText, FlxTilemap etc.). It's NME's issue.
-8. Because I chose drawTiles() method there are several additional methods for FlxSprite (FlxText, FlxButton) and FlxTilemap for draw-order control:
+5. For dynamic text in cpp use new FlxTextField class which extends FlxText but uses standart TextFields from flash. It is about 2x faster (if you often change the text), but it need more control. For example if you "kill" FlxTextField it still will be rendered. Use setVisibility() / getVisibility() methods for controlling it's visibility.
+6. Added "x", "y", "width" and "height" getters/setters on cpp target for better camera manipulation. For example, if you want to change camera's size and position (for a game with multiple cameras or in other case). Need to think more about it...
+7. Added "fog" property to FlxCamera (in cpp). Try it for yourself. Nothing special.
+8. There are differencies in scaled FlxCamera posiotioning between flash and cpp.
+9. Setting FlxCamera's alpha will affect only it's backgound but not everything else that is drawn on that camera (FlxSprite, FlxText, FlxTilemap etc.). It's NME's issue.
+10. Because I chose drawTiles() method there are several additional methods for FlxSprite (FlxText, FlxButton) and FlxTilemap for draw-order control:
  - TileSheetManager.swapDrawableObjects(obj1:FlxObject, obj2:FlxObject) - changes the draw order of tileSheets of these objects
  - TileSheetManager.swapTileSheets(id1:Int, id2:Int) - swaps the draw order of tileSheets with these ids
  - TileSheetManager.setTileSheetIndex(id:Int, index:Int) - changes draw order of tileSheet with id to index
  - TileSheetManager.getMaxIndex() - returns current maximum draw index
  - FlxSprites and FlxTilemaps has getTileSheetIndex() method which returns draw index of it's tileSheet
 
-9. Not rendering system specific but numpad keys are broken. It is also NME's issue
+11. Not rendering system specific but numpad keys are broken. It is also NME's issue
 
 maybe I'll remember something else

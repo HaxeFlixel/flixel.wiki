@@ -2,7 +2,7 @@
 2. There is only uniform scaling for FlxSprites (see par.1). Only scale.x property affects the size of graphics.
 3. Setting antialiasing property of FlxSprite will affect all FlxSprites which share the same bitmapData (see par.1)
 4. On cpp target FlxText will be usable only for statical text fields (because it use bitmapData generation/manipulation which is slow on cpu)
-5. For dynamic text in cpp use new FlxTextField class which extends FlxText but uses standart TextFields from flash. It is about 2x faster (if you often change the text), but it need more control. For example if you "kill" FlxTextField it still will be rendered. Use setVisibility() / getVisibility() methods for controlling it's visibility. FlxTextField objects are drawn above all other FlxSprites and FlxTilemaps.
+5. For dynamic text in cpp use new FlxTextField class which extends FlxText but uses standart TextFields from flash. It is about 2x faster (if you often change the text), but it need more control. For example if you "kill" FlxTextField it still will be rendered. Use setVisibility() / getVisibility() methods for controlling it's visibility. FlxTextField objects are drawn above all other FlxSprites and FlxTilemaps. And I almost forgot to say that FlxTextField doesn't support rotation (that's pity).
 6. Added "x", "y", "width" and "height" getters/setters on cpp target for better camera manipulation. For example, if you want to change camera's size and position (for a game with multiple cameras or in other case).
 7. Added "fog" property to FlxCamera (in cpp). Try it for yourself. Nothing special.
 8. There are differencies in scaled FlxCamera posiotioning between flash and cpp.

@@ -1,6 +1,10 @@
 ### Port Mode demo for the proof
 
-### FlxText: You'll need to avoid to use FlxText for dynamic text (I think to replace it with standart TextField or FlxBitmapFont from FlixelPowerTools). It's usable only for static texts.
+### FlxText: You'll need to avoid to use FlxText for dynamic text. It's usable only for static texts.
+
+### FlxBitmapFont:
+- make it work with the new render system
+- make bitmap tilelist for nokia font
 
 ### FlxSprite:
 - load default graphic in constructor causes crash error

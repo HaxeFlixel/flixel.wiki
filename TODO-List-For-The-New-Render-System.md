@@ -4,7 +4,7 @@
 - make it work with the new render system
 - make bitmap tilelist for nokia font
 
-### Change tileSheet drawing according to new NME's API on SVN. That's easy because I centralized rendering code.
+### Change tileSheet drawing according to new NME's API on SVN (after next release candidate or official release will be out). That's easy because I centralized rendering code.
 
 ### FlxSprite:
 - load default graphic in constructor causes crash error

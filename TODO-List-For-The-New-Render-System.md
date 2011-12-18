@@ -15,5 +15,3 @@
 
 ### See "// TODO" tags in source
 ### See "#if flash" tags in source (for example useHandCursor, colorTransform etc.)
-
-### Maybe add drawing api to FlxSprite for faster line-drawing in cpp?

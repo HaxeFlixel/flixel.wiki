@@ -3,7 +3,7 @@
 3. Setting antialiasing property of FlxSprite will affect all FlxSprites which share the same bitmapData (see par.1)
 4. On cpp target FlxText will be usable only for statical text fields (because it use bitmapData generation/manipulation which is slow on cpu)
 5. For dynamic text in cpp use new FlxTextField class which extends FlxText but uses standart TextFields from flash. It is about 2x faster (if you often change the text), but it need more control. For example if you "kill" FlxTextField it still will be rendered. Use setVisibility() / getVisibility() methods for controlling it's visibility.
-6. Added "x", "y", "width" and "height" getters/setters on cpp target for better camera manipulation. For example, if you want to change camera's size and position (for a game with multiple cameras or in other case). Need to think more about it...
+6. Added "x", "y", "width" and "height" getters/setters on cpp target for better camera manipulation. For example, if you want to change camera's size and position (for a game with multiple cameras or in other case).
 7. Added "fog" property to FlxCamera (in cpp). Try it for yourself. Nothing special.
 8. There are differencies in scaled FlxCamera posiotioning between flash and cpp.
 9. Setting FlxCamera's alpha will affect only it's backgound but not everything else that is drawn on that camera (FlxSprite, FlxText, FlxTilemap etc.). It's NME's issue.

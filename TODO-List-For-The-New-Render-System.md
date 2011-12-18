@@ -2,6 +2,7 @@
 
 ### FlxCamera:
 - fix camera rotation for cpp
+- fix camera zooming for cpp
 
 ### FlxSprite:
 - load default graphic in constructor causes crash error

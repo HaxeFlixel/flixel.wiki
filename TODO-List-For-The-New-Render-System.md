@@ -14,4 +14,3 @@
 ### Need to view all the code after new system will be "finished"
 
 ### See "// TODO" tags in source
-### See "#if flash" tags in source (for example useHandCursor, colorTransform etc.)

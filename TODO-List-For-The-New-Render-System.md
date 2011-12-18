@@ -6,7 +6,7 @@
 ### Asset management:
 - rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)
 
-### FlxG and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
+### FlxG, FlxButton and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 
 ### FlxG and FlxGame:
 - clear plugin list when switching to another state. This is original Flixel's issue

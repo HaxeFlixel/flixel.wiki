@@ -14,6 +14,6 @@
  - TileSheetManager.getMaxIndex() - returns current maximum draw index
  - FlxSprites and FlxTilemaps has getTileSheetIndex() method which returns draw index of it's tileSheet
 
-11. Not rendering system specific but numpad keys are broken. It is also NME's issue
+11. Not rendering system specific but numpad and functional (F1-F12) keys are broken. It is also NME's issue
 
 maybe I'll remember something else

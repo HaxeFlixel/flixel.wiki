@@ -15,6 +15,7 @@
  - TileSheetManager.getMaxIndex() - returns current maximum draw index
  - FlxSprites and FlxTilemaps has getTileSheetIndex() method which returns draw index of it's tileSheet
 
-12. Not rendering system specific but numpad and functional (F1-F12) keys are broken. It is also NME's issue
+12. Not render specific but for cpp target you have to use wav files. For flash target you can use mp3 and wav.
+13. Not rendering system specific but numpad and functional (F1-F12) keys are broken. It is also NME's issue
 
 maybe I'll remember something else

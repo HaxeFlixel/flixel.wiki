@@ -1,13 +1,6 @@
-### Port Mode demo for the proof
-
 ### FlxBitmapFont:
 - make it work with the new render system
 - make bitmap tilelist for nokia font
-
-### Change tileSheet drawing according to new NME's API on SVN (after next release candidate or official release will be out). That's easy because I centralized rendering code (see TileSheetManager and TileSheetData classes).
-
-### FlxSprite:
-- load default graphic in constructor causes crash error
 
 ### Asset management:
 - rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)

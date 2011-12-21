@@ -10,8 +10,5 @@
  - FlxGradient
  - maybe couple other classes
 
-
 2. From other sources:
- - FlxEmitterExt (from https://github.com/krix/ParticleTest)
- - FlxTilemapExt (from https://github.com/TheTurnipMaster/SlopeDemo)
  - FlxCaveGenerator (from http://forums.flixel.org/index.php/topic,2544.0.html)

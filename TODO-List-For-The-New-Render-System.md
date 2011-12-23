@@ -1,3 +1,5 @@
+### Check draw() methods of all FlxObject subclasses (see _bakedRotations and cameras properties) + Maybe add ID to FlxCamera.
+
 ### FlxBitmapFont:
 - make it work with the new render system
 - make bitmap tilelist for nokia font

@@ -1,4 +1,4 @@
-### Check draw() methods of all FlxObject subclasses (see _bakedRotations and cameras properties) + Maybe add ID to FlxCamera.
+### Check draw() methods of all FlxObject subclasses (see _bakedRotations and cameras properties) + use ID property of FlxCamera's instances.
 
 ### FlxBitmapFont:
 - make it work with the new render system

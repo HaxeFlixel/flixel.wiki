@@ -1,4 +1,4 @@
-### Check draw() methods of all FlxObject subclasses (see _bakedRotations and cameras properties) + use ID property of FlxCamera's instances.
+### Add destroyTileSheet() methods to all FlxObject subclasses. This method should be used with caution.
 
 ### FlxBitmapFont:
 - make it work with the new render system

@@ -15,7 +15,7 @@
  - TileSheetManager.getMaxIndex() - returns current maximum draw index
  - FlxSprites and FlxTilemaps has getTileSheetIndex() method which returns draw index of it's tileSheet
 12. You have to call updateTileSheet() method for FlxSprites and FlxTilemaps after loading graphics in them (e.g. makeGraphic(), loadGraphic(), loadRotatedGraphic(), loadMap()). If you forget to call it then you won't see anything in c++ version of program.
-13. New graphical assets management system: now you can pass String or Class<Bitmap> Graphic parameter to appropriate methods of FlxSprite, FlxTilemap, etc. (e.g. loadGraphic(), loadRotatedGraphic(), loadMap(), etc.). This should make easier your work with graphics. Thanks to Maggo (https://github.com/Maggo) for idea.
+13. New graphical assets management system: now you can pass String or Class<Bitmap> as a Graphic parameter to appropriate methods of FlxSprite, FlxTilemap, etc. (e.g. loadGraphic(), loadRotatedGraphic(), loadMap(), etc.). This should make easier your work with graphics. Thanks to Maggo (https://github.com/Maggo) for idea.
 
 14. Not render specific but for cpp target you have to use wav files. For flash target you can use mp3 and wav.
 15. Not rendering system specific but numpad and functional (F1-F12) keys are broken. It is also NME's issue

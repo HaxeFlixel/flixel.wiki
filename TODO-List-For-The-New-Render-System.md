@@ -4,9 +4,6 @@
 - make it work with the new render system
 - make bitmap tilelist for nokia font
 
-### Asset management:
-- rewrite methods for adding new graphics to the image cache of the game (using asset path as the key)
-
 ### FlxG, FlxGame, FlxButton and FlxDebugger are use additional "feeler" sprites for mouse events (on cpp target). Maybe I need to remove them then I finish new render system?
 
 ### FlxG and FlxGame:

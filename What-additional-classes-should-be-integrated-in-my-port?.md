@@ -1,8 +1,4 @@
 1. From FlixelPowerTools:
- - FlxVelocity
- - FlxControl
- - FlxWeapon
- - Bullet
  - FlxBitmapFont (maybe, I need further check)
  - FlxBar (maybe, I need further check)
  - FlxDelay

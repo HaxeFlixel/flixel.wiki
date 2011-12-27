@@ -10,6 +10,7 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - FlxControlHandler
 - FlxDelay
 - FlxDisplay
+- FlxGradient (I don't recommend you to intensively use it on cpp target, because it rely on bitmapData manipulation method which are terribly slow on cpp. So use it only for creation of statical images)
 - FlxMath
 - FlxVelocity
 - FlxWeapon

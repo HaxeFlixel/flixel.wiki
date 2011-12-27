@@ -5,8 +5,10 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - FlxCaveGenerator (from http://forums.flixel.org/index.php/topic,2544.0.html) -- cellular automata level generator. The caves are random each time you call the function.
 
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):
+- FlxColor
 - FlxControl
 - FlxControlHandler
+- FlxDelay
 - FlxDisplay
 - FlxMath
 - FlxVelocity

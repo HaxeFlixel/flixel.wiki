@@ -3,6 +3,9 @@
 It also provides a new function "setMotion" to control particle behavior even more (this class can be found in "addons" package).
 - FlxTilemapExt (from https://github.com/TheTurnipMaster/SlopeDemo) -- a Flixel Tilemap class that supports sloped tiles and one-way "cloud" tiles. This class is largely based on earlier versions by Dirk Bunk and several other people (this class can be found in "addons" package).
 - FlxCaveGenerator (from http://forums.flixel.org/index.php/topic,2544.0.html) -- cellular automata level generator. The caves are random each time you call the function.
+- FlxTilemapExt (from http://forums.flixel.org/index.php/topic,5398.0.html) -- tile to FlxSprite convertion function is added to FlxTilemap class.
+- Flixel Pathfinding - Option for narrow diagonal movement (from http://forums.flixel.org/index.php/topic,5065.0.html) - is also added to FlxTilemap class. You can use this option by setting "WideDiagonal" additional parameter of findPath() method to false (default is true).
+- FlxObject.followPath() autoStop fix (from https://github.com/AdamAtomic/flixel/pull/213). You can use this option by setting "StopWhenFinished" parameter of followPath() method.
 
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):
 - FlxColor

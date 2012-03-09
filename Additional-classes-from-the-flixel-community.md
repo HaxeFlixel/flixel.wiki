@@ -9,12 +9,16 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - Now camera can fadeIn and fadeOut (from https://github.com/AdamAtomic/flixel/issues/190). You can use it by setting "FadeIn" parameter of fade() method (in FlxCamera and FlxG classes).
 
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):
+- FlxCollision (pixelPerfectCheck not working in cpp now)
 - FlxColor
 - FlxControl
 - FlxControlHandler
 - FlxDelay
 - FlxDisplay
+- FlxExtendedSprite
 - FlxGradient (I don't recommend you to intensively use it on cpp target, because it rely on bitmapData manipulation method which are terribly slow on cpp. So use it only for creation of statical images)
 - FlxMath
+- FlxMouseControl
 - FlxVelocity
 - FlxWeapon
+- MouseSpring

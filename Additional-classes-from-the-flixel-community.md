@@ -9,6 +9,7 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - Now camera can fadeIn and fadeOut (from https://github.com/AdamAtomic/flixel/issues/190). You can use it by setting "FadeIn" parameter of fade() method (in FlxCamera and FlxG classes).
 
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):
+- FlxBitmapFont
 - FlxCollision (pixelPerfectCheck() works for rotated sprites also (with loadRotatedGraphic). But you should set alphaTolerance parameter to something like 250 (not 255)). pixelPerfectCheck() method is extremely slow on cpp!!!
 - FlxColor
 - FlxControl

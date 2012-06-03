@@ -7,7 +7,9 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - Flixel Pathfinding - Option for narrow diagonal movement (from http://forums.flixel.org/index.php/topic,5065.0.html) - is also added to FlxTilemap class. You can use this option by setting "WideDiagonal" additional parameter of findPath() method to false (default is true).
 - FlxObject.followPath() autoStop fix (from https://github.com/AdamAtomic/flixel/pull/213). You can use this option by setting "StopWhenFinished" parameter of followPath() method.
 - Now camera can fadeIn and fadeOut (from https://github.com/AdamAtomic/flixel/issues/190). You can use it by setting "FadeIn" parameter of fade() method (in FlxCamera and FlxG classes).
-- BTNTilemap from Greg Lieberman (http://bullettimeninja.blogspot.com/2012/01/lasers-and-ray-casting.html) with fixed raycasting.
+- added BTNTilemap class from Greg Lieberman (http://bullettimeninja.blogspot.com/2012/01/lasers-and-ray-casting.html) with fixed raycasting.
+- Added rayHit() function to FlxTilemap that explicitly returns an FlxPoint if the ray hits anything, and returns null otherwise (https://github.com/AdamAtomic/flixel/pull/225). Default ray() function relies on passing a variable as reference to receive the hit result, which does not seem to work. 
+
 
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):
 - FlxBitmapFont

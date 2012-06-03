@@ -12,6 +12,7 @@ It also provides a new function "setMotion" to control particle behavior even mo
 
 
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):
+- FlxBar
 - FlxBitmapFont
 - FlxCollision (pixelPerfectCheck() works for rotated sprites also (with loadRotatedGraphic). But you should set alphaTolerance parameter to something like 250 (not 255)). pixelPerfectCheck() method is extremely slow on cpp!!!
 - FlxColor
@@ -21,6 +22,7 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - FlxDisplay
 - FlxExtendedSprite
 - FlxGradient (I don't recommend you to intensively use it on cpp target, because it rely on bitmapData manipulation method which are terribly slow on cpp. So use it only for creation of statical images)
+- FlxGridOverlay
 - FlxMath
 - FlxMouseControl
 - FlxVelocity

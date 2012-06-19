@@ -15,6 +15,7 @@ It also provides a new function "setMotion" to control particle behavior even mo
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):
 - FlxBar
 - FlxBitmapFont
+- FlxButtonPlus
 - FlxCollision (pixelPerfectCheck() method works on flash only!!!).
 - FlxColor
 - FlxControl

@@ -30,3 +30,6 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - FlxVelocity
 - FlxWeapon
 - MouseSpring
+- FlxSpecialFX (supports only StarfieldFX now)
+- BaseFX
+- StarfieldFX

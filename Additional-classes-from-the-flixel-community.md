@@ -10,6 +10,8 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - added BTNTilemap class from Greg Lieberman (http://bullettimeninja.blogspot.com/2012/01/lasers-and-ray-casting.html) with fixed raycasting.
 - Added rayHit() function to FlxTilemap that explicitly returns an FlxPoint if the ray hits anything, and returns null otherwise (https://github.com/AdamAtomic/flixel/pull/225). Default ray() function relies on passing a variable as reference to receive the hit result, which does not seem to work. 
 - Added ZoomCamera class from Greg Lieberman (http://bullettimeninja.blogspot.com/2011/09/zoom-camera.html)
+- Added OgmoLevelLoader class from Sam Batista.
+- Added FlxTrail class from Gamma11 (http://forums.flixel.org/index.php?topic=6683.0)
 
 
 ### Classes from Flixel Power Tools (https://github.com/photonstorm/Flixel-Power-Tools):

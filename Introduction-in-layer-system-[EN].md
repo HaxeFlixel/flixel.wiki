@@ -46,7 +46,7 @@ We created a layer with an atlas of 1024 by 1024 pixels in this example. Now it'
 #if (cpp || neko)
 // The player is a sprite with graphics already loaded 
 myLayer.add(player);
-// We should player sprite to state also
+// We should add player sprite to state also
 add(player);
 #end
 ```

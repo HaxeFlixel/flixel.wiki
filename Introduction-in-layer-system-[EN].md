@@ -73,4 +73,6 @@ If you dig into `FlxBasic` code, you'll notice that it has the layer property. T
 
 4. `FlxText` class is a special case as it can often change its appearance (when the text changes), so it is always in a separate layer (which you cannot change) for each of the objects of this class. The only way to control the order of drawing objects of this class is to change the order of layers (moving the layer up or down in the stack rendering).
 
+You may notice slight delays (jumps in FPS) when you create an atlas and add a new image into it. It is recommended to add all the images in the atlas at the state's `create()` method to avoid this problem. In the next version we plan to add a separate application for atlas building (something like "Texture packer" but simpler) that will help to get rid of this disadvantage.
+
 And finally one note about colors blending. There is only support for `NORMAL` and `ADD` so far. You may set the blend mode for a layer and for sprite in this layer. This will lead to blend mode change for all objects in that layer in both cases. If you want to have a different blend mode for a single sprite, you will need to create a new layer (with the same atlas) and set it's blend mode property individually.

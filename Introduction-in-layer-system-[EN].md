@@ -46,6 +46,8 @@ We created a layer with an atlas of 1024 by 1024 pixels in this example. Now it'
 #if (cpp || neko)
 // The player is a sprite with graphics already loaded 
 myLayer.add(player);
+// We should player sprite to state also
+add(player);
 #end
 ```
 We add sprite’s graphics to the atlas by using layer’s `add()` method. Nothing will happen if the atlas already has this image. The application will invoke an error (or crash) if there isn’t enough space in atlas.

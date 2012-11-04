@@ -6,8 +6,8 @@ There have been many significant changes as you may have noticed `TileSheetManag
 
 The following methods for layer manipulation are available in `FlxState`:
 ```
-getLayerAt(index:Int)
-getLayerIndex(layer:FlxLayer)
+getLayerAt(index:Int):FlxLayer
+getLayerIndex(layer:FlxLayer):Int
 getMaxIndex():Int
 addLayer(Layer:FlxLayer):FlxLayer
 addLayerAt(layer:FlxLayer, index:Int):FlxLayer
@@ -24,7 +24,7 @@ Each layer has a very interesting property - `atlas`, which is an object of the 
 There are 2 types of Atlases in current version:
 
 1. Atlases that are created automatically. 
-These Atlases are created when you create and add sprites. This type contains only one image. By default the sprites that use the same graphics also use the same layer, this is created automatically (Similar to a previous working version). These layers are also added to the state automatically, which simplifies prototyping;
+These Atlases are created when you create and add sprites. This type contains only one image. By default the sprites that use the same graphics also use the same layer, this is created automatically (Similar to a previous working version). These layers are also added to the state automatically and newly created sprites are automatically added to the these layers, which simplifies prototyping;
 
 2. Atlases that you create. 
 These Atlases may contain one or more images. They are one of the most important new features in this version.

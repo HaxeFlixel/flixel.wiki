@@ -16,7 +16,6 @@
 11. New graphical assets management system: now you can pass String or Class<Bitmap> as a Graphic parameter to appropriate methods of FlxSprite, FlxTilemap, etc. (e.g. loadGraphic(), loadRotatedGraphic(), loadMap(), etc.). This should make easier your work with graphics. Thanks to Maggo (https://github.com/Maggo) for idea.
 12. For FlxSprites which can rotate better use loadGraphic() method on cpp.
 
-13. Not render specific but for cpp target you have to use wav files. For flash target you can use mp3 and wav.
-14. Not rendering system specific but numpad and functional (F1-F12) keys are broken. It is also NME's issue
+13. Not rendering system specific but numpad and functional (F1-F12) keys are broken. It is also NME's issue
 
 maybe I'll remember something else

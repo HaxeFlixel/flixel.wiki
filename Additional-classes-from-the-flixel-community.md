@@ -18,7 +18,7 @@ It also provides a new function "setMotion" to control particle behavior even mo
 - FlxBar
 - FlxBitmapFont
 - FlxButtonPlus
-- FlxCollision (pixelPerfectCheck() method works on flash only!!!).
+- FlxCollision
 - FlxColor
 - FlxControl
 - FlxControlHandler

@@ -2,7 +2,7 @@ Welcome to the HaxeFlixel wiki!
 
 - [Command-line tool instructions](https://github.com/Beeblerox/HaxeFlixel/wiki/Command-line-tool)
 - [Introduction in layer system (v1.07) (RU)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-in-layer-system-for-v1.07-%5BRU%5D)
-- [Introduction in layer system (v1.07) (EN)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-in-layer-system-v1.07-%5BEN%5D)
+- [Introduction in layer system (v1.07) (EN)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-in-layer-system-for-v1.07-%5BEN%5D)
 - [Differences between Flash and CPP render systems](https://github.com/Beeblerox/HaxeFlixel/wiki/Differences-between-Flash-and-CPP-render-systems)
 - [Additional classes from the flixel community](https://github.com/Beeblerox/HaxeFlixel/wiki/Additional-classes-from-the-flixel-community)
 - [TODO List For The New Render System](https://github.com/Beeblerox/HaxeFlixel/wiki/TODO-List-For-The-New-Render-System)

@@ -1,6 +1,6 @@
 Layer system, introduced in the previous version (1.07), wasn't as flexible as many wanted, and required to take into account their specifics. Therefore, it was replaced by a "new" system of graphics rendering, I tried to incorporate the best of the layer system, making it more flexible. I refused to use layers at all, and now the order of rendering graphics on native platforms is exactly the same as on Flash, but I had to pay a small fraction of the performance. Here are the comparative results of the test [FlixelBunnyMark](https://github.com/Beeblerox/HaxeFlixelDemoes/tree/master/FlixelBunnyMark) on my computer:
 ```
-Количество кроликов		Система слоев	        Новая система
+Number of bunnies		Layer system	        New DrawStack system
 10000				59			59
 15000				51			47
 20000				41			38

@@ -1,6 +1,7 @@
 Welcome to the HaxeFlixel wiki!
 
 - [Command-line tool instructions](https://github.com/Beeblerox/HaxeFlixel/wiki/Command-line-tool)
+- [Introduction in DrawStack rendering system for v1.08 and later (EN)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-in-DrawStack-rendering-system-for-v1.08-and-later-EN)
 - [Introduction in DrawStack rendering system for v1.08 and later (RU)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-in-DrawStack-rendering-system-for-v1.08-and-later-RU)
 - [Introduction in layer system (v1.07) (RU)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-in-layer-system-for-v1.07-%5BRU%5D)
 - [Introduction in layer system (v1.07) (EN)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-in-layer-system-for-v1.07-%5BEN%5D)

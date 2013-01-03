@@ -1,4 +1,4 @@
-The Layer system, which was introduced in the version (1.07), wasn't as flexible as many wanted, and needed to be written on a case by case basis. To address these problems, I've replaced it with a "new" system of graphics rendering, which incorporates the best of the layer system, but makes it more flexible. 
+The Layer system, which was introduced in version (1.07), wasn't as flexible as many wanted, and needed to be written on a case by case basis. To address these problems, I've replaced it with a "new" system of graphics rendering, which incorporates the best of the layer system, but makes it more flexible. 
 
 The new approach doesn't use layers at all, and now the order of rendering graphics on native platforms is exactly the same as on Flash. This approach is very close to the original layer approach in performance. 
 

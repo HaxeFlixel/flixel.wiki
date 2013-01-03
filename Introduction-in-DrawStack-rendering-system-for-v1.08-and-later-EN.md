@@ -14,7 +14,7 @@ Now, each of FlxBasic objects have an `atlas` property (instead of `layer` in th
 2. atlases that you create. They may contain one or more images. Atlas creation has changed a little bit and now it looks like this:
 ```
 var myAtlas:Atlas = FlxG.state.createAtlas("atlasName", atlasWidth, atlasHeight);
-Все, атлас создан и добавлен в кэш атласов, теперь его можно назначать объектам:
+// That's it. Your atlas has been created and added to atlas cache. You can assign it to objects now:
 mySprite.atlas = myAtlas;
 ```
 Now our sprite uses this atlas for rendering.

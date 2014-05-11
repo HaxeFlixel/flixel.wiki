@@ -1,4 +1,6 @@
-Welcome to the HaxeFlixel wiki!
+This wiki is outdated. Please refer to our [official docs](http://haxeflixel.com/documentation/).
+
+***
 
 - [Command-line tool instructions (outdated)](https://github.com/Beeblerox/HaxeFlixel/wiki/Command-line-tool)
 - [Introduction in DrawStack rendering system for v1.08 and later (EN) (outdated)](https://github.com/Beeblerox/HaxeFlixel/wiki/Introduction-to-DrawStack-rendering-system-for-v1.08-and-later-EN)

@@ -8,10 +8,10 @@ Flixel 5.0.0 is the first major update to flixel since 2016. Since then, we've a
 ## Collisions Preserve Momentum [#2422](https://github.com/HaxeFlixel/flixel/pull/2422)
 Collisions with `FlxG.collide` between objects of different masses used to flip out and act strangely, this is now corrected.  This is still a breaking change, however, and anyone depending on the old system should be aware.  For instance, any game using `FlxReplay` to replay player runs with collisions using objects of different mass or elasticity will have invalid replays on the new system.  To keep the Flixel 4.0 collision physics on a Flixel 5.0 game you can use the compiler constant `FLX_4_LEGACY_COLLISION`.
 
+## Angles at 0˚ Point Right, Not Up [#2482](https://github.com/HaxeFlixel/flixel/pull/2482)
+There used to be some inconsistencies regarding angles, almost every math utility would point right at 0 degrees, but not everywhere. Notably `FlxSwipe` and `FlxPath` treated 0 degrees as up. If you're using a `FlxPath` on a sprite with `autoRotate` enabled, you'll need to change your sprite to face right at 0 degrees. (actually wait, I should make an offset property to solve this more easily)
+
 ## FlxVector is Dead, All Hail FlxPoint [#2557](https://github.com/HaxeFlixel/flixel/pull/2557)
 It seemed silly to have 2 separate 2d position classes, so we took every method in `FlxVector` and moved them all to `FlxPoint`. `FlxVector` Still exists, but it's been reduced to a deprecated typedef of `FlxPoint`. Not many devs knew FlxVector existed, so hopefully this will expose more devs to cool features like `length` and `degrees`  getter/setters, or math helpers like `dotProduct` and `bounceWithFriction`.
 
 As a bonus, we've also added math operators, like `+`, `+=`, `-`, `-=`, `*` and `*=`.
-
-## Angles at 0˚ Point Right, Not Up [#2482](https://github.com/HaxeFlixel/flixel/pull/2482)
-There used to be some inconsistencies regarding angles, almost every math utility would point right at 0 degrees, but not everywhere. Notably `FlxSwipe` and `FlxPath` treated 0 degrees as up. If you're using a `FlxPath` on a sprite with `autoRotate` enabled, you'll need to change your sprite to face right at 0 degrees. (actually wait, I should make an offset property to solve this more easily)

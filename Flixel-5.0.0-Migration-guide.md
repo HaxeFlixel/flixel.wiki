@@ -5,6 +5,9 @@ Flixel 5.0.0 is the first major update to flixel since 2016. Since then, we've a
 2. [Talk about the beta, if we end up having a beta]
 3. Be sure to check out the [changelog](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md) for a quick overview of every change that was made
 
+## Collisions Preserve Momentum [#2422](https://github.com/HaxeFlixel/flixel/pull/2422)
+Collisions with `FlxG.collide` between objects of different masses used to flip out and act strangely, this is now corrected.  This is still a breaking change, however, and anyone depending on the old system should be aware.  For instance, any game using `FlxReplay` to replay player runs with collisions using objects of different mass or elasticity will have invalid replays on the new system.  To keep the Flixel 4.0 collision on a Flixel 5.0 game you can use the compiler constant `FLX_4_LEGACY_COLLISION`.
+
 ## FlxVector is Dead, All Hail FlxPoint [#2557](https://github.com/HaxeFlixel/flixel/pull/2557)
 It seemed silly to have 2 separate 2d position classes, so we took every method in `FlxVector` and moved them all to `FlxPoint`. `FlxVector` Still exists, but it's been reduced to a deprecated typedef of `FlxPoint`. Not many devs knew FlxVector existed, so hopefully this will expose more devs to cool features like `length` and `degrees`  getter/setters, or math helpers like `dotProduct` and `bounceWithFriction`.
 

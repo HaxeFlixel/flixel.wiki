@@ -10,5 +10,5 @@ It seemed silly to have 2 separate 2d position classes, so we took every method 
 
 As a bonus, we've also added math operators, like `+`, `+=`, `-`, `-=`, `*` and `*=`.
 
-## Angles at 0 Point Right, Not Up [#2482](https://github.com/HaxeFlixel/flixel/pull/2482)
+## Angles at 0˚ Point Right, Not Up [#2482](https://github.com/HaxeFlixel/flixel/pull/2482)
 There used to be some inconsistencies regarding angles, almost every math utility would point right at 0 degrees, but not everywhere. Notably `FlxSwipe` and `FlxPath` treated 0 degrees as up. If you're using a `FlxPath` on a sprite with `autoRotate` enabled, you'll need to change your sprite to face right at 0 degrees. (actually wait, I should make an offset property to solve this more easily)

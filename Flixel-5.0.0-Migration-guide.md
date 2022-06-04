@@ -5,7 +5,7 @@ Flixel 5.0.0 is the first major update to flixel since 2016. Since then, we've a
 2. [Talk about the beta, if we end up having a beta]
 3. Be sure to check out the [changelog](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md) for a quick overview of every change that was made
 
-## New Default Save Location
+## New Default Save Location #2566
 The old default args for `FlxG.save.bind` were `("flixel", null)` where null would be replaced with the full url or file path to the application.  This created issues where releasing updates could create a new save path.  The new args are generated from your Project.xml's `file` and `company` metadata, respectively.  Game's will automatically look for the legacy save file, and migrate the data over to the new save if it exists.
 
 You can also specify your own desired save path for `FlxG.save`, just call `FlxG.save.bind("mySaveName", "mySavePath");` before instantiating your `FlxGame` and it will be used by flixel, internally, to save and load sound, window and debug preferences.  Previously the default save would overwrite this value when the FlxGame is initialized

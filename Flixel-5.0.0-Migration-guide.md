@@ -1,9 +1,8 @@
 Flixel 5.0.0 is the first major update to flixel since 2016. Since then, we've added many new features without messing up existing games but if you want to make a great game engine, you need to make a few breaking changes. In order to keep major version updates to a minimum, we ended up stock-piling a large list of fixes and features. This guide will help you utilize them in your existing Flixel 4 games.
 
 ## How to Migrate
-1. If you're project is using an older version than 4.11, it might be a good idea to try 4.11 before 5.0
-2. [Talk about the beta, if we end up having a beta]
-3. Be sure to check out the [changelog](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md) for a quick overview of every change that was made
+1. If you're project is using an older version than 4.11, it might be a good idea to try 4.11 before grabbing the latest haxelib
+2. Be sure to check out the [changelog](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md) for a quick overview of every change that was made
 
 ## New Default Save Location [#2566](https://github.com/HaxeFlixel/flixel/pull/2566)
 The old default args for `FlxG.save.bind` were `("flixel", null)` where null would be replaced with the full url or file path to the application.  This created issues where releasing updates could create a new save path.  The new args are generated from your Project.xml's `file` and `company` metadata, respectively.  Game's will automatically look for the legacy save file, and migrate the data over to the new save if it exists.
@@ -20,3 +19,10 @@ There used to be some inconsistencies regarding angles, almost every math utilit
 It seemed silly to have 2 separate 2d position classes, so we took every method in `FlxVector` and moved them all to `FlxPoint`. `FlxVector` Still exists, but it's been reduced to a deprecated typedef of `FlxPoint`. Not many devs knew FlxVector existed, so hopefully this will expose more devs to cool features like `length` and `degrees`  getter/setters, or math helpers like `dotProduct` and `bounceWithFriction`.
 
 As a bonus, we've also added math operators, like `+`, `+=`, `-`, `-=`, `*` and `*=`.
+
+## AssetPaths has less caveats (Not merged yet)
+AssetPaths (or any class built using `FlxAssets.buildFileReferences`) will no longer throw an error when two files have the same file name. Now it will give a warning and ignore whichever file is nested more deeply in the folder, or whichever file was found later.
+
+The `filterExtensions` arg was removed and replaced with `include` and `exclude` args. These new args can either be an `EReg`, or a wildcard string, similar to openfl's project.xml args. For example to exclude everything in a folder called "test", as well as any .psd files, you would either use `"*/test/*|*.ase"` or `~/\/test\/|.ase/`.
+
+Lastly, the `rename` arg was changed, significantly. Custom renaming is already a relatively new and unknown feature of AssetPaths, but now it may be the most powerful! The `rename` arg is a function that will take a filepath (a relative filepath from the project.xml) and returns a field name used to access that path.

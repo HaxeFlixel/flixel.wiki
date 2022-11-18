@@ -20,7 +20,7 @@ It seemed silly to have 2 separate 2d position classes, so we took every method 
 
 As a bonus, we've also added math operators, like `+`, `+=`, `-`, `-=`, `*` and `*=`.
 
-## AssetPaths has less caveats (Not merged yet)
+## AssetPaths has less caveats [#2575](https://github.com/HaxeFlixel/flixel/pull/2575)(Not merged yet)
 AssetPaths (or any class built using `FlxAssets.buildFileReferences`) will no longer throw an error when two files have the same file name. Now it will give a warning and ignore whichever file is nested more deeply in the folder, or whichever file was found later.
 
 The `filterExtensions` arg was removed and replaced with `include` and `exclude` args. These new args can either be an `EReg`, or a wildcard string, similar to openfl's project.xml args. For example to exclude everything in a folder called "test", as well as any .psd files, you would either use `"*/test/*|*.ase"` or `~/\/test\/|\.ase/`.

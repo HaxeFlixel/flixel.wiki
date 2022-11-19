@@ -2,7 +2,12 @@ Flixel 5.0.0 is the first major update to flixel since 2016. Since then, we've a
 
 ## How to Migrate
 1. If you're project is using an older version than 4.11, it might be a good idea to try 4.11 before grabbing the latest haxelib
-2. Be sure to check out the [changelog](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md) for a quick overview of every change that was made
+2. Be sure to check out the [changelog](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md#500-alpha-november-18-2022) for a quick overview of every change that was made
+
+## Alpha ([all 5.0.0-alpha changes](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md#500-alpha-november-18-2022))
+The latest release is actually an 5.0.0-alpha, because we still have a few more major features to implement in the very near future. Even though things may change, soon, we wanted to get our current changes and features out there. People don't seem to use the git version of haxelibs and we've spent a considerable amount of time pointing 4.11 users to existing solutions for old flixel problems.
+
+We encourage everyone to upgrade to the alpha and test out all the new features. Things are still changing but everything should be pretty stable. This page will continue to update as major updates are added, each release will have it's own section until all of the major changes for 5.0.0 are officially finished.
 
 ## New Default Save Location [#2566](https://github.com/HaxeFlixel/flixel/pull/2566)
 The old default args for `FlxG.save.bind` were `("flixel", null)` where null would be replaced with the full url or file path to the application.  This created issues where releasing updates could create a new save path.  The new args are generated from your Project.xml's `file` and `company` metadata, respectively.  Game's will automatically look for the legacy save file, and migrate the data over to the new save if it exists.

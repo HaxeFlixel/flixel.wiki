@@ -31,3 +31,12 @@ AssetPaths (or any class built using `FlxAssets.buildFileReferences`) will no lo
 The `filterExtensions` arg was removed and replaced with `include` and `exclude` args. These new args can either be an `EReg`, or a wildcard string, similar to openfl's project.xml args. For example to exclude everything in a folder called "test", as well as any .psd files, you would either use `"*/test/*|*.ase"` or `~/\/test\/|\.ase/`.
 
 Lastly, the `rename` arg was changed, significantly. Custom renaming is already a relatively new and unknown feature of AssetPaths, but now it may be the most powerful! The `rename` arg is a function that will take a filepath (a relative filepath from the project.xml) and returns a field name used to access that path. The previous versions there would be no way to include two files with the same name, for instance, "assets/images/mario/walk.png" and "assets/images/luigi/walk.png" wouldn't be allowed, now you can call them `mario_walk.png` and `luigi_walk.png`. Additionally, you can return `null` to exclude a specific file.
+
+## FlxAxes is now an enum abstract
+A simple change, but could impact your projects, in addition to adding a NONE value, FlxAxes is now an `Int` abstract that uses bit flags.
+```hx
+var X    = 0x01;
+var Y    = 0x10;
+var XY   = 0x11;
+var NONE = 0x00;
+```

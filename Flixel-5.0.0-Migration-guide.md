@@ -40,3 +40,4 @@ var Y    = 0x10;
 var XY   = 0x11;
 var NONE = 0x00;
 ```
+This means you can't use of the `match` method anymore, but checks like `if (axes.match(X | XY))` can be replaced with `if (axes.x)`.

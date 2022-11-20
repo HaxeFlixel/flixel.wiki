@@ -41,3 +41,26 @@ var XY   = 0x11;
 var NONE = 0x00;
 ```
 This means you can't use of the `match` method anymore, but checks like `if (axes.match(X | XY))` can be replaced with `if (axes.x)`.
+
+## Zoom arg removed from FlxGame Constructor (#2591)
+If you would like your game to have a large pixel size, simple set width and height to a fraction of your window size, defined by your Project.xml. for instance, in 4.11 if your FlxGame constructor was:
+```haxe
+new FlxGame(
+    stage.stageWidth  / 2, // width
+    stage.stageHeight / 2, // height
+    MenuState,             // initial state
+    2,                     // zoom
+    60,                    // update framerate
+    60                     // draw framerate
+);
+```
+Just remove the zoom property, like so:
+```haxe
+new FlxGame(
+    stage.stageWidth  / 2, // width
+    stage.stageHeight / 2, // height
+    MenuState,             // initial state
+    60,                    // update framerate
+    60                     // draw framerate
+);
+```

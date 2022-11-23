@@ -59,3 +59,8 @@ new FlxGame(
     60                     // draw framerate
 );
 ```
+
+## FlxMouseEventManager is now an instance, not a static manager [#2540](https://github.com/HaxeFlixel/flixel/pull/2540)
+Rather than having a single, static manager for globally managed mouse events, now you can have multiple instances, just like [FlxTweenManager](https://github.com/HaxeFlixel/flixel/blob/dev/flixel/tweens/FlxTween.hx#L940) or [FlxTimerManager](https://github.com/HaxeFlixel/flixel/blob/dev/flixel/util/FlxTimer.hx#L238). We also added a `FlxMouseEvent` class with static methods that will call the corresponding methods on the default manager.
+
+You can see how the [FlxMouseEventManager demo](https://haxeflixel.com/demos/FlxMouseEventManager/) was migrated, [here](https://github.com/HaxeFlixel/flixel-demos/pull/298/files). In short replace static calls like `FlxMouseEventManager.add(...)` with calls to `FlxMouseEvent.add(...)`.

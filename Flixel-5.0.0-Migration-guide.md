@@ -1,7 +1,7 @@
 Flixel 5.0.0 is the first major update to flixel since 2016. Since then, we've added many new features without messing up existing games but if you want to make a great game engine, you need to make a few breaking changes. In order to keep major version updates to a minimum, we ended up stock-piling a large list of fixes and features. This guide will help you utilize them in your existing Flixel 4 games.
 
 ## How to Migrate
-1. If you're project is using an older version than 4.11, it might be a good idea to try 4.11 before grabbing the latest haxelib
+1. If your project is using an older version than 4.11, it might be a good idea to try 4.11 before grabbing the latest haxelib
 2. Be sure to check out the [changelog](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md#500-alpha-november-18-2022) for a quick overview of every change that was made
 
 ## New Default Save Location [#2566](https://github.com/HaxeFlixel/flixel/pull/2566)

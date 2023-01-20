@@ -1,4 +1,4 @@
-For posterity. This was removed from CHANGELOG out of fear that it would get unwieldy and take too long to load. 
+For posterity. This was removed from [CHANGELOG.md](https://github.com/HaxeFlixel/flixel/blob/dev/CHANGELOG.md) out of fear that it would get unwieldy and take too long to load. 
 
 
 3.3.12 (December 15, 2015)

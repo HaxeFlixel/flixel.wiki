@@ -6,4 +6,5 @@ A list of repos and libraries made with the purpose of extending HaxeFlixel's ca
 ## Zerolib-Flixel - [link](https://github.com/01010111/zerolib-flixel)
 Zerolib-flixel is a library of extensions, utilities, and other helpful classes for making games quickly in haxeflixel! There's also a framework agnostic version simply called [Zerolib](https://github.com/01010111/zerolib)
 
-
+## FlxAnimate - [link](https://github.com/Dot-Stuff/flxanimate)
+FlxAnimate is a repository made by [CheemsAndFriends](https://github.com/CheemsAndFriends) and [DotWith](https://github.com/DotWith) made for playing all spritesheet formats and the mysterious but interesting export called `Texture Atlas`

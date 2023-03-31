@@ -11,3 +11,6 @@ A list of repos and libraries made with the purpose of extending HaxeFlixel's ca
 
 ## FlxGif
 [FlxGif](https://github.com/MAJigsaw77/flxgif) is [Yagp's Gif Player](https://github.com/yanrishatum/yagp/) for HaxeFlixel.
+
+## hxCodec
+[HxCodec](https://github.com/polybiusproxy/hxCodec) is A library which adds native video support for OpenFL and HaxeFlixel.

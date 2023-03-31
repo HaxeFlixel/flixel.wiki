@@ -8,3 +8,6 @@ Zerolib-flixel is a library of extensions, utilities, and other helpful classes 
 
 ## FlxAnimate - [link](https://github.com/Dot-Stuff/flxanimate)
 FlxAnimate is a repository made by [CheemsAndFriends](https://github.com/CheemsAndFriends) and [DotWith](https://github.com/DotWith) made for playing all spritesheet formats and the mysterious but interesting export called `Texture Atlas`
+
+##FlxGif - [link](https://github.com/MAJigsaw77/flxgif)
+[Yagp's Gif Player](https://github.com/yanrishatum/yagp/) for HaxeFlixel.

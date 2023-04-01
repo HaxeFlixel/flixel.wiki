@@ -12,6 +12,8 @@ A series of tools for creating and UI elements and managing ui events in HaxeFli
 ## [Flixel-Demos](https://github.com/HaxeFlixel/flixel-demos)
 a collection of 80+ demos using the HaxeFlixel engine and demonstrating its capabilities. All the ones that are compatible with a web target (HTML5 and/or Flash) can be found on [haxeflixel.com/demos](http://haxeflixel.com/demos/).
 
+![](https://github.com/HaxeFlixel/flixel-demos/blob/dev/demoSelection.png)
+
 # External Flixel Libraries
 A list of repos and libraries made with the purpose of extending HaxeFlixel's capabilities. One day, these may be officially incorporated into HaxeFlixel, but for now they serve a niche demand on their own.
 

@@ -3,7 +3,7 @@ A concise list of tools useful to HaxeFlixel developers. This list is under cons
 # Official Flixel Libraries
 
 ## [![Flixel-Addons](https://raw.github.com/HaxeFlixel/haxeflixel.com/master/src/files/images/flixel-logos/flixel-addons.png)](https://github.com/HaxeFlixel/flixel-addons)
-[Flixel-Addons]() is a set of useful, but optional classes for HaxeFlixel created by the community. Includes some classes from the [Flixel Power Tools](https://github.com/photonstorm/Flixel-Power-Tools).
+A set of useful, but optional classes for HaxeFlixel created by the community. Includes some classes from the [Flixel Power Tools](https://github.com/photonstorm/Flixel-Power-Tools).
 
 ## [![Flixel-UI](https://raw.github.com/HaxeFlixel/haxeflixel.com/master/src/files/images/flixel-logos/flixel-ui.png)](https://github.com/HaxeFlixel/flixel-ui)
 A series of tools for creating and UI elements and managing ui events in HaxeFlixel.

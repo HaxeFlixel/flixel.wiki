@@ -8,7 +8,7 @@ A set of useful, but optional classes for HaxeFlixel created by the community. I
 ## [![Flixel-UI](https://raw.github.com/HaxeFlixel/haxeflixel.com/master/src/files/images/flixel-logos/flixel-ui.png)](https://github.com/HaxeFlixel/flixel-ui)
 A series of tools for creating and UI elements and managing ui events in HaxeFlixel.
 
-## [![Flixel-Demos](https://raw.github.com/HaxeFlixel/haxeflixel.com/master/src/files/images/flixel-logos/flixel-ui.png)](https://github.com/HaxeFlixel/flixel-demos)
+## [![Flixel-Demos](https://raw.github.com/HaxeFlixel/haxeflixel.com/master/src/files/images/flixel-logos/flixel-demos.png)](https://github.com/HaxeFlixel/flixel-demos)
 a collection of 80+ demos using the HaxeFlixel engine and demonstrating its capabilities. All the ones that are compatible with a web target (HTML5 and/or Flash) can be found on [haxeflixel.com/demos](http://haxeflixel.com/demos/).
 
 # External Flixel Libraries

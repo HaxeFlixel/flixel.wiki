@@ -17,7 +17,7 @@ git remote add geo https://github.com/lcapps-luke/flixel.git
 When people submit PRs to flixel, we often add their fork to our local repo (outlined above), so that we can check out, test and make changes. It is Not only harder to keep track of branches if they are all named "dev" but we are often not allowed to make changes to the dev branch of other repos, unless specifically added. If you make a new feature branch off of flixel:dev by default flixel contributers are allowed to push changes to it.
 
 Making new branches is easy in vscode's github ui, or in most desktop Git UI clients, or you can use Git's command line interface, like so (make sure you are on the flixel:dev branch before running these commands)
-```hx
+```
 git checkout -B new-branch
 git push --set-upstream geo new-branch
 ```

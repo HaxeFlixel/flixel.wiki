@@ -22,5 +22,8 @@ git checkout -B new-branch
 git push --set-upstream geo new-branch
 ```
 
-## I have an idea for a feature
+### Provide Examples
+Create a small test state that highlights the change, fix or feature you wish to merge. Every pull request will trigger Github checks which compile and run unit tests, coverage tests, demos and snippets, and this can often notify us that something was unintentionally changed or broken, but it's not perfect. We still manually verify every change, so if you don't create a test, we will, when we have time. Here's an [example of test states](https://github.com/Geokureli/flixel-tests/tree/main/Source/states) created to test haxeflixel changes, some of them provide a link to the PR, too.
+
+## Creating New Features
 Only submit features that you have a practical use for, or features that you have used in other frameworks. Please, do not submit features that you think people will "theoretically" need. Most of the rejected feature PRs to flixel are from people who, when asked, cannot even produce a practical use-case of their own feature. If you are new to open-source development and you think a feature would help flixel, I recommend making a proprietary version in a personal project, releasing that in your own public repo, see how others intend to use it and then, once it has been battle-tested, try adding it to flixel or flixel-addons.

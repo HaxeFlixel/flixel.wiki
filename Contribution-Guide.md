@@ -10,7 +10,7 @@ You'll need to make you're own fork of flixel, do so by clicking this button in 
 <img width="687" alt="Screenshot 2023-05-28 at 1 54 02 PM" src="https://github.com/HaxeFlixel/flixel/assets/2609513/dc74389c-3865-49bd-bb0b-b505cbb54583">.
 I recommend cloning the flixel repo via `git clone https://github.com/HaxeFlixel/flixel.git`, and then adding your fork as a new remote. Here's an example of how user @Geokureli added their fork as a unique remote, labelled "geo"
 ```
-git remote add geo https://github.com/lcapps-luke/flixel.git
+git remote add geo https://github.com/geokureli/flixel.git
 ```
 
 ## Use Feature Branches

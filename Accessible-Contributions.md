@@ -3,9 +3,8 @@ Does contributing to open source projects seem interesting but scary to you? It 
 ## Better Demos
 [Demos](https://haxeflixel.com/demos/) are an important step for people learning  HaxeFlixel, whenever people ask how to use Flixel features I typically send them a link to a demo.
 
-[Polish up demos](https://github.com/HaxeFlixel/flixel-demos/issues/287) - Many old demos don't work on html and need to be removed or fixed; various others can be greatly improved in various ways.
-
-[Use Kenney Assets in some of the demos](https://github.com/HaxeFlixel/flixel-demos/issues/314) - Some of the demos look like they were made over a decade ago, _because they were!_ lets modernize them with new images with some free-to-use graphics
+1. [Polish up demos](https://github.com/HaxeFlixel/flixel-demos/issues/287) - Many old demos don't work on html and need to be removed or fixed; various others can be greatly improved in various ways.
+2. [Use Kenney Assets in some of the demos](https://github.com/HaxeFlixel/flixel-demos/issues/314) - Some of the demos look like they were made over a decade ago, _because they were!_ lets modernize them with new images with some free-to-use graphics
 
 ## More Snippets
 

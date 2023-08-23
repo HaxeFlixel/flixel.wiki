@@ -14,4 +14,6 @@ Does contributing to open source projects seem interesting but scary to you? It 
 - [Add Fullscreen Button to all demos](https://github.com/HaxeFlixel/flixel-demos/issues/322)
 - [Help make Snippets more Mobile Friendly](https://github.com/HaxeFlixel/snippets.haxeflixel.com/issues/26)
 
+***
+
 More to come 

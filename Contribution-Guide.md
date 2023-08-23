@@ -3,7 +3,7 @@
 [Documentation Style Guide](https://github.com/HaxeFlixel/flixel/wiki/Documentation--Style-Guide) is also under construction.
 
 # Low Hanging Fruit
-[This page](https://github.com/HaxeFlixel/flixel/wiki/Accessible-Contributions) lists newcomer-friendly issues that I would like help on.
+The [Accessible Contributions page](https://github.com/HaxeFlixel/flixel/wiki/Accessible-Contributions) lists newcomer-friendly issues that I would like help on.
 
 # Submitting Changes
 You'll need to make you're own fork of flixel, do so by clicking this button in the top right of the page

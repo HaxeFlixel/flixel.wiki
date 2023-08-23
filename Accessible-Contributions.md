@@ -14,6 +14,9 @@ Does contributing to open source projects seem interesting but scary to you? It 
 - [Add Fullscreen Button to all demos](https://github.com/HaxeFlixel/flixel-demos/issues/322)
 - [Help make Snippets more Mobile Friendly](https://github.com/HaxeFlixel/snippets.haxeflixel.com/issues/26)
 
+## Easy Changes
+I've added the [Easy Change](https://github.com/HaxeFlixel/flixel/labels/Easy%20Change) tag to Flixel's Github issues so people can easily find them without needing to manually add them to this list. I'll add this tag for other libraries, soon.
+
 ***
 
 More to come 

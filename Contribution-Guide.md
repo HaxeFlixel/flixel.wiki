@@ -31,9 +31,12 @@ Explain why you need this change and why you made that change in this particular
 [No one ever wants screenshots of text](https://meta.stackoverflow.com/questions/285551/why-should-i-not-upload-images-of-code-data-errors/285557#285557), link to any actual lines of code in github and [use codeblocks](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks) to share code or error messages
 
 Using code blocks:
-\`\`\`haxe
+
+````
+```haxe
 trace("Hello, world!");
-\`\`\`
+```
+````
 
 Result:
 ```haxe

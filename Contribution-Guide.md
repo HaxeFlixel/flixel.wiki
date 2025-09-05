@@ -27,6 +27,19 @@ git push --set-upstream geo new-branch
 ## Provide a description
 Explain why you need this change and why you made that change in this particular way. PRs with blank descriptions will be seen as low-effort, and ignored.
 
+## Use code blocks
+[No one ever wants screenshots of text](https://meta.stackoverflow.com/questions/285551/why-should-i-not-upload-images-of-code-data-errors/285557#285557), link to any actual lines of code in github and [use codeblocks](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks) to share code or error messages
+
+Using code blocks:
+\`\`\`haxe
+trace("Hello, world!");
+\`\`\`
+
+Result:
+```haxe
+trace("Hello, world!");
+```
+
 ## Provide Examples
 Create a small test state that highlights the change, fix or feature you wish to merge. Every pull request will trigger Github checks which compile and run unit tests, coverage tests, demos and snippets, and this can often notify us that something was unintentionally changed or broken, but it's not perfect. We still manually verify every change, so if you don't create a test, we will, when we have time. Here's an [example of test states](https://github.com/Geokureli/flixel-tests/tree/main/Source/states) created to test haxeflixel changes, some of them provide a link to the PR, too.
 

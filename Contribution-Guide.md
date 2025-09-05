@@ -24,6 +24,9 @@ git checkout -B new-branch
 git push --set-upstream geo new-branch
 ```
 
+## Provide a description
+Explain why you need this change and why you made that change in this particular way. PRs with blank descriptions will be seen as low-effort, and ignored.
+
 ## Provide Examples
 Create a small test state that highlights the change, fix or feature you wish to merge. Every pull request will trigger Github checks which compile and run unit tests, coverage tests, demos and snippets, and this can often notify us that something was unintentionally changed or broken, but it's not perfect. We still manually verify every change, so if you don't create a test, we will, when we have time. Here's an [example of test states](https://github.com/Geokureli/flixel-tests/tree/main/Source/states) created to test haxeflixel changes, some of them provide a link to the PR, too.
 
